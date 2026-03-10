@@ -1,3 +1,3 @@
 FSAD Git Lab Notes
 - Initialized repository
-- Added sample Java file and notes (feature update)
+- Added sample Java file and notes (feature update + bug fix merged)
